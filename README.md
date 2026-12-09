@@ -2,7 +2,7 @@
 
 **Accepted at WACV 2027**
 
-[Sparse Gradient Merging for Test-Time Adaptation of Vision-Language Models](https://arxiv.org/abs/2612.12865)
+[![arXiv](https://img.shields.io/badge/arXiv-2612.12865-b31b1b.svg?logo=arxiv&logoColor=white)](https://arxiv.org/abs/2612.12865)
 
 This is the official implementation of our WACV 2027 paper.
 
